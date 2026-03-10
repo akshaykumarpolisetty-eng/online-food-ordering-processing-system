@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Foodie Restaurant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🍔 Foodie Restaurant</h1>
+</header>
+
+<div class="container">
+
+<h2>Menu</h2>
+<div id="menu"></div>
+
+<h2>Your Orders</h2>
+<ul id="orders"></ul>
+
+<br>
+
+<button onclick="processOrder()">Process Order</button>
+<button onclick="cancelOrder()">Cancel Order</button>
+<button onclick="undoCancel()">Undo Cancel</button>
+<button onclick="sortOrders()">Sort Orders by Price</button>
+
+<h2>Order History</h2>
+<ul id="history"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
